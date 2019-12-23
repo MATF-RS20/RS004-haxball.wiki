@@ -11,4 +11,4 @@ Within the second week, the following was done:
 
 * Client initial GUI
 
-![Initial gui](/images/03_client_initial_gui)
+[[/images/03_client_initial_gui.png|Initial GUI]]
