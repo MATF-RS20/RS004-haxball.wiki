@@ -9,4 +9,6 @@ Within the second week, the following was done:
 
 [[/images/02_server_mocked_ui.png|Server UI]]
 
+* Client initial GUI
 
+[[/images/03_client_initial_gui|Initial GUI]]
